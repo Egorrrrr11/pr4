@@ -1,0 +1,5 @@
+package ru.mirea.egor.pr4.internetmagazin;
+
+public enum UserRole {
+    ADMIN, USER
+}
